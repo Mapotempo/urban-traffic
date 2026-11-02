@@ -1,0 +1,30 @@
+urban-traffic
+=============
+
+Required Notice: Copyright (c) 2026 Melting Point (Woop)
+
+The code is licensed under the PolyForm Noncommercial License 1.0.0
+(see LICENSE, https://polyformproject.org/licenses/noncommercial/1.0.0).
+The two reference tables it reads are
+NOT part of this repository; they are derived data with their own licences,
+which travel with them wherever they are redistributed.
+
+population_h3.parquet
+  Derived from Kontur Population 2023-11-01 (H3 resolution 8, aggregated to
+  resolution 7) — https://data.humdata.org/dataset/kontur-population-dataset
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+  Attribution: "Kontur Population (CC BY 4.0)". Kontur fuses GHSL, Meta,
+  Microsoft Buildings, Copernicus Global Land Service Land Cover and
+  OpenStreetMap.
+
+land_cover_h3.parquet
+  Derived from Copernicus Corine Land Cover 2018, 100 m raster —
+  https://land.copernicus.eu/pan-european/corine-land-cover/clc2018
+  Licence: Copernicus data and information policy (free, full and open access;
+  attribution required). Attribution: "Corine Land Cover 2018 (Copernicus)",
+  produced with funding by the European Union.
+
+Calibration
+  The diurnal congestion profile and the amplitude (max_slowdown = 0.42) were
+  fitted against HERE travel-time responses on French intra-city corridors.
+  No HERE data is redistributed here: only the fitted constants are.
