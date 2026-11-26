@@ -5,9 +5,11 @@ Required Notice: Copyright (c) 2026 Melting Point (Woop)
 
 The code is licensed under the PolyForm Noncommercial License 1.0.0
 (see LICENSE, https://polyformproject.org/licenses/noncommercial/1.0.0).
-The two reference tables it reads are
-NOT part of this repository; they are derived data with their own licences,
-which travel with them wherever they are redistributed.
+
+The two reference tables it reads are NOT part of this repository and NOT
+covered by that licence; they are derived data with their own licences, which
+travel with them wherever they are redistributed. Both are published, with
+these attributions, at https://doi.org/10.5281/zenodo.24561890.
 
 population_h3.parquet
   Derived from Kontur Population 2023-11-01 (H3 resolution 8, aggregated to
@@ -21,8 +23,9 @@ land_cover_h3.parquet
   Derived from Copernicus Corine Land Cover 2018, 100 m raster —
   https://land.copernicus.eu/pan-european/corine-land-cover/clc2018
   Licence: Copernicus data and information policy (free, full and open access;
-  attribution required). Attribution: "Corine Land Cover 2018 (Copernicus)",
-  produced with funding by the European Union.
+  attribution required). Attribution: "© European Union, Copernicus Land
+  Monitoring Service 2018, European Environment Agency (EEA)". Produced with
+  funding by the European Union.
 
 Calibration
   The diurnal congestion profile and the amplitude (max_slowdown = 0.42) were

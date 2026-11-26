@@ -37,7 +37,15 @@ From a checkout: `uv sync` (engine, server and test tools).
 
 ## Reference tables
 
-The model reads two parquet tables (~67 MB together), not stored in git:
+The model reads two parquet tables (~67 MB together), not stored in git but
+published on Zenodo, [doi:10.5281/zenodo.24561890](https://doi.org/10.5281/zenodo.24561890)
+(a published record never changes; a rebuild is a new version with a new DOI):
+
+```bash
+for f in population_h3 land_cover_h3; do
+  curl -fLo data/$f.parquet "https://zenodo.org/records/24561890/files/$f.parquet?download=1"
+done
+```
 
 | file | content | source |
 |---|---|---|
