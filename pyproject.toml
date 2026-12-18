@@ -9,6 +9,7 @@ description = "Time-of-day urban road speed factors from H3 population density a
 readme = "README.md"
 license = "PolyForm-Noncommercial-1.0.0"
 license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Melting Point (Woop)" }]
 requires-python = ">=3.11"
 dependencies = [
     "numpy>=1.26",
@@ -25,6 +26,12 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: GIS",
 ]
+
+[project.urls]
+Repository = "https://github.com/Mapotempo/urban-traffic"
+Issues = "https://github.com/Mapotempo/urban-traffic/issues"
+Changelog = "https://github.com/Mapotempo/urban-traffic/blob/main/CHANGELOG.md"
+"Reference tables" = "https://doi.org/10.5281/zenodo.24561890"
 
 [project.optional-dependencies]
 # GCS-backed table resolution (tables.resolve_source with GCS_BUCKET_NAME).
